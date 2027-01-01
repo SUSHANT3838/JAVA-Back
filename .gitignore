@@ -1,0 +1,11 @@
+# Database files
+*.sql
+*.db
+*.sqlite
+
+# Configuration files
+.env
+config.properties
+
+# Build files
+target/
